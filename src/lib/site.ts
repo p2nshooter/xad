@@ -11,7 +11,7 @@ export const SITE = {
   locale: 'en',
   heroLead: 'Technology,',
   heroAccent: 'decoded',
-  adClient: 'ca-pub-6371903555702163',
+  adClient: 'ca-pub-6560360898389273', // pemilik, 7 Des 2026: xad.es = 6560360898389273 saja
   analyticsEndpoint: 'https://api.ulyah.com/track',
   adConfigEndpoint: 'https://api.ulyah.com/content/ad-config',
 } as const;
