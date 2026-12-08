@@ -1,5 +1,12 @@
 # xad — standing rules
 
+## xad.es is published with ulyah.com (owner, 8 Dec 2026)
+
+Owner, 8 Dec 2026: „xad kerjakan ke CF baru nya, jgn ke CF lama, xad.es itu situs muslim berarti gabung dengan ulyah.com“.
+
+- xad.es is a Muslim site and belongs with ulyah.com: it is published by `p2nshooter/ulyah.com` (`statis-muslim.yml`) on
+  ulyah.com's new Cloudflare account, as static files. Site work for xad.es goes there.
+- This repository never deploys to Cloudflare, and never to the old account. Its workflow is a manual build check only.
 
 ## Private archives (owner, 8 Dec 2026)
 
